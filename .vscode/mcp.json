@@ -1,0 +1,20 @@
+{
+  "servers": {
+    "Sitecore Local": {
+      "type": "stdio",
+      "command": "npx",
+      "args": ["@antonytm/mcp-sitecore-server@latest"],
+      "env": {
+        "TRANSPORT": "stdio",
+        "GRAPHQL_ENDPOINT": "https://sc105sc.dev.local/sitecore/api/edge/graphql",
+        "GRAPHQL_SCHEMAS": "edge,master,core",
+        "GRAPHQL_API_KEY": "{485D816C-A854-429B-A9B4-6064F339EA74}",
+        "ITEM_SERVICE_SERVER_URL": "https://sc105sc.dev.local",
+        "ITEM_SERVICE_DOMAIN": "sitecore",
+        "ITEM_SERVICE_USERNAME": "admin",
+        "ITEM_SERVICE_PASSWORD": "b",
+        "NODE_TLS_REJECT_UNAUTHORIZED": "0"
+      }
+    }
+  }
+}
